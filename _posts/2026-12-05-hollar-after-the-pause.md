@@ -4,6 +4,7 @@ title: "一次潦草的出逃"
 permalink: /posts/hollar-after-the-pause/
 description: "*HYDRATION 被盗事件风险处理记录*"
 date: 2026-12-05
+image: /assets/images/hollar-after-the-pause.png
 ---
 
 本篇是一个普通投资者一步步提升风险认知，并亲身经历了一次 DEFI 项目风险事件的记录，过程平平无奇，没有什么精彩刺激的绝处逢生，也未在文中做深入的复盘和思考，只是单纯觉得过程还算有点意思，就整理发上来了。

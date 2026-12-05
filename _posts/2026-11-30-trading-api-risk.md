@@ -4,6 +4,7 @@ title: "密钥泄露以后，最多能亏多少？"
 permalink: /posts/trading-api-risk/
 description: "关掉交易 API 的提现权限后，账户里还有多少钱可能受损？"
 date: 2026-11-30
+image: /assets/images/trading-api-risk.png
 ---
 
 *个人交易系统安全建设笔记。*
