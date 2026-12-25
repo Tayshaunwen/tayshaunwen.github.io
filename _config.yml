@@ -3,6 +3,7 @@ title: Tayshaun Wen
 description: 加密货币量化交易员的研究笔记：CeFi/DeFi 套利与链上风险。
 author: Tayshaun Wen
 lang: zh-CN
+timezone: Asia/Shanghai
 url: "https://tayshaunwen.github.io"
 baseurl: ""
 theme: minima
